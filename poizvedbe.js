@@ -200,10 +200,10 @@ for (const id of videi) {
 // 7. Dolocitev tem videoposnetkov
 
 const teme = {
-    v01: ["Sportna prehrana", "Zdravje sportnikov"],
-    v02: ["Misicna masa", "Prehrana in trening"],
-    v03: ["Tek", "Trening moci", "Preventiva poskodb"],
-    v04: ["Imunski sistem", "Skeletne misice"]
+    v01: ["športna prehrana", "zdravje", "regeneracija"],
+    v02: ["prehrana", "mišična masa", "trening"],
+    v03: ["tek", "trening moči", "preprečevanje poškodb"],
+    v04: ["imunski sistem", "mišice", "zdravje"]
 };
 
 for (const id of videi) {
