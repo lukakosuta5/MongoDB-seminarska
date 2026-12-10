@@ -1,0 +1,116 @@
+[{
+  "_id": {
+    "$oid": "6b199fb2a679228fb1cd2b11"
+  },
+  "video_id": "v01",
+  "naslov": "Prehrana športnikov",
+  "datum": "2013-09-13",
+  "vrsta": "informativni prispevek",
+  "vir": "Spletna TV",
+  "povezava": "https://www.youtube.com/watch?v=IN6oLK44nVk",
+  "opis": "Pomen pravilne prehrane športnikov, učinkov vadbe in regeneracije telesa.",
+  "kljucne_besede": [
+    "športnik",
+    "beljekovina",
+    "prehrana",
+    "športen",
+    "hvala",
+    "vsebovati",
+    "šport",
+    "železo",
+    "kri",
+    "minuta"
+  ],
+  "teme": [
+    "športna prehrana",
+    "zdravje",
+    "regeneracija"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b199fb2a679228fb1cd2b12"
+  },
+  "video_id": "v02",
+  "naslov": "Proteini.si svetovalec odgovarja: Dieta za mišično maso",
+  "datum": "2021-09-21",
+  "vrsta": "informativni prispevek",
+  "vir": "Proteini.si",
+  "povezava": "https://www.youtube.com/watch?v=1Xx15JTzGFU",
+  "opis": "Prehrana za pridobivanje in vzdrževanje mišične mase.",
+  "kljucne_besede": [
+    "masa",
+    "mišičen",
+    "kaloričen",
+    "dijeta",
+    "posameznik",
+    "beljakovina",
+    "graditi",
+    "hujšanje",
+    "nujno",
+    "gainer"
+  ],
+  "teme": [
+    "prehrana",
+    "mišična masa",
+    "trening"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b199fb2a679228fb1cd2b13"
+  },
+  "video_id": "v03",
+  "naslov": "TEK, TRENING ZA MOČ, KREPITEV MIŠIC, PREVENTIVA, HITROST",
+  "datum": "2024-09-16",
+  "vrsta": "izobraževalni videoposnetek",
+  "vir": "Trener, atlet, športnik, Gašper Predanič",
+  "povezava": "https://www.youtube.com/watch?v=w4Juz98ppzc",
+  "opis": "Pomen treninga moči, izboljšanje tehnike teka, hitrosti in preprečevanje poškodb.",
+  "kljucne_besede": [
+    "sila",
+    "elastika",
+    "tek",
+    "pristati",
+    "zgoditi",
+    "hitrost",
+    "pliometričen",
+    "togost",
+    "močen",
+    "absorcija"
+  ],
+  "teme": [
+    "tek",
+    "trening moči",
+    "preprečevanje poškodb"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b199fb2a679228fb1cd2b14"
+  },
+  "video_id": "v04",
+  "naslov": "Mišica in osnove imunskega sistema | Stamina.project",
+  "datum": "2026-08-30",
+  "vrsta": "izobraževalni videoposnetek",
+  "vir": "Stamina.project",
+  "povezava": "https://www.youtube.com/watch?v=1itKl2RzPC0",
+  "opis": "Vloga skeletnih mišic pri delovanju imunskega sistema, presnovi in zdravju.",
+  "kljucne_besede": [
+    "imunski",
+    "skeleten",
+    "sistem",
+    "odziv",
+    "aktivacija",
+    "celica",
+    "miščen",
+    "okolje",
+    "vnetje",
+    "mišica"
+  ],
+  "teme": [
+    "imunski sistem",
+    "mišice",
+    "zdravje"
+  ]
+}]

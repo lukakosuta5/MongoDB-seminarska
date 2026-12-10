@@ -1,0 +1,2189 @@
+[{
+  "_id": {
+    "$oid": "6b199ccac3cf50b739f2ac55"
+  },
+  "video_id": "v01",
+  "sentence_id": 7,
+  "besedilo": "Oglikove hidrate, veljakovine in maščobe.",
+  "stevilo_besed": 7,
+  "tip_teksta": "informativni prispevek",
+  "vir": "Spletna TV"
+},
+{
+  "_id": {
+    "$oid": "6b199ccac3cf50b739f2ac5b"
+  },
+  "video_id": "v01",
+  "sentence_id": 13,
+  "besedilo": "Ta prehrana deluje zelo visoko na hormonskem ravnobensju in tudi za potrebe energije za nega športnika.",
+  "stevilo_besed": 17,
+  "tip_teksta": "informativni prispevek",
+  "vir": "Spletna TV"
+},
+{
+  "_id": {
+    "$oid": "6b199ccac3cf50b739f2ac58"
+  },
+  "video_id": "v01",
+  "sentence_id": 10,
+  "besedilo": "Sam vrhodski športnik pa sama uravnotežna prehrana za njega ni več dovoljna in mora posegati tudi po različnih športnih dodatkih.",
+  "stevilo_besed": 21,
+  "tip_teksta": "informativni prispevek",
+  "vir": "Spletna TV"
+},
+{
+  "_id": {
+    "$oid": "6b199ccac3cf50b739f2ac59"
+  },
+  "video_id": "v01",
+  "sentence_id": 11,
+  "besedilo": "V športu ločimo kot tri različne vrste prehrani.",
+  "stevilo_besed": 9,
+  "tip_teksta": "informativni prispevek",
+  "vir": "Spletna TV"
+},
+{
+  "_id": {
+    "$oid": "6b199ccac3cf50b739f2ac6e"
+  },
+  "video_id": "v01",
+  "sentence_id": 32,
+  "besedilo": "Se pravi, to so razni zrezki, bifte, ki goveja meso in to železo se tudi zelo dobro absorbira.",
+  "stevilo_besed": 22,
+  "tip_teksta": "informativni prispevek",
+  "vir": "Spletna TV"
+},
+{
+  "_id": {
+    "$oid": "6b199ccac3cf50b739f2ac71"
+  },
+  "video_id": "v01",
+  "sentence_id": 35,
+  "besedilo": "Če ni daljša od 45 minut, takrat ni potrebe, da splaniramo, koliko bomo pili mese, ker ne bomo dehidrili v 45 minutah.",
+  "stevilo_besed": 27,
+  "tip_teksta": "informativni prispevek",
+  "vir": "Spletna TV"
+},
+{
+  "_id": {
+    "$oid": "6b199ccac3cf50b739f2ac74"
+  },
+  "video_id": "v01",
+  "sentence_id": 38,
+  "besedilo": "Za vse, ki se s športom ukvarjate, da bi ohranili ali okrepili telesno pripravljenost in s tem zmanjšali možnost, da bi zboleli, tako stroga pravila prehranjevanja niso nujna.",
+  "stevilo_besed": 33,
+  "tip_teksta": "informativni prispevek",
+  "vir": "Spletna TV"
+},
+{
+  "_id": {
+    "$oid": "6b199ccac3cf50b739f2ac79"
+  },
+  "video_id": "v01",
+  "sentence_id": 43,
+  "besedilo": "Hvala.",
+  "stevilo_besed": 2,
+  "tip_teksta": "informativni prispevek",
+  "vir": "Spletna TV"
+},
+{
+  "_id": {
+    "$oid": "6b199ccac3cf50b739f2ac5e"
+  },
+  "video_id": "v01",
+  "sentence_id": 16,
+  "besedilo": "Najbolj pomembni segment so multivitamini, ki jih dobimo dejansko v vakiranih kot multivitamini, lahko pa tudi nadomeščeno posamezne vitamine, katerih naše telo ne mora sintetizirati, a ne posamezno kot samo C-vitamin, B-vitamin-12, ki je zelo pomemben pri vegetarijalceh, ker se vnaša samoživalsko hrano, E-vitamin, ki je zelo visok antioksidan, A-vitamin dejansko, ki se tudi z samimi karetenoidi vršča v antioksidanke.",
+  "stevilo_besed": 82,
+  "tip_teksta": "informativni prispevek",
+  "vir": "Spletna TV"
+},
+{
+  "_id": {
+    "$oid": "6b199ccac3cf50b739f2ac63"
+  },
+  "video_id": "v01",
+  "sentence_id": 21,
+  "besedilo": "Sam kazein je zelo visoko prisoten, recimo v skutji.",
+  "stevilo_besed": 11,
+  "tip_teksta": "informativni prispevek",
+  "vir": "Spletna TV"
+},
+{
+  "_id": {
+    "$oid": "6b199ccac3cf50b739f2ac57"
+  },
+  "video_id": "v01",
+  "sentence_id": 9,
+  "besedilo": "Sama prehrano ločimo, predvsem v zelo klušnih elementih, se pravi, v sam rekreativni športnik se lahko uravnoteženo prehranjuje in bo vse nam uspešno.",
+  "stevilo_besed": 27,
+  "tip_teksta": "informativni prispevek",
+  "vir": "Spletna TV"
+},
+{
+  "_id": {
+    "$oid": "6b199ccac3cf50b739f2ac5d"
+  },
+  "video_id": "v01",
+  "sentence_id": 15,
+  "besedilo": "Največ, kot samo športno prehrano, dobimo na par segmentov.",
+  "stevilo_besed": 12,
+  "tip_teksta": "informativni prispevek",
+  "vir": "Spletna TV"
+},
+{
+  "_id": {
+    "$oid": "6b199ccac3cf50b739f2ac72"
+  },
+  "video_id": "v01",
+  "sentence_id": 36,
+  "besedilo": "Lahko si sami pripravimo napetek, stisnemo limono, lahko maličko solijo, zaradi malih elektrolitov, pa kakšno fruktozo lahko damo v to pijač.",
+  "stevilo_besed": 26,
+  "tip_teksta": "informativni prispevek",
+  "vir": "Spletna TV"
+},
+{
+  "_id": {
+    "$oid": "6b199ccac3cf50b739f2ac60"
+  },
+  "video_id": "v01",
+  "sentence_id": 18,
+  "besedilo": "Največ in najpogostejše uporabljene beljekovine na trgu so mlečne beljekovine, ki se ločijo na dve oziroma tri podzvrste.",
+  "stevilo_besed": 20,
+  "tip_teksta": "informativni prispevek",
+  "vir": "Spletna TV"
+},
+{
+  "_id": {
+    "$oid": "6b199ccac3cf50b739f2ac64"
+  },
+  "video_id": "v01",
+  "sentence_id": 22,
+  "besedilo": "Te beljekovine pa dlje časa obeležijo v želodcu in dajajo dejansko nivo ameno kislin počas sprošča v kri, kar pomeni, da zagotavljajo dlje časa počasno sproščanje v kri, kar je zelo pomembno po treningu oziroma kot na domestek obroka.",
+  "stevilo_besed": 43,
+  "tip_teksta": "informativni prispevek",
+  "vir": "Spletna TV"
+},
+{
+  "_id": {
+    "$oid": "6b199ccac3cf50b739f2ac67"
+  },
+  "video_id": "v01",
+  "sentence_id": 25,
+  "besedilo": "In jajčene beljekovine, kateri imajo še zmeri zelo dobro biološko vrednost.",
+  "stevilo_besed": 13,
+  "tip_teksta": "informativni prispevek",
+  "vir": "Spletna TV"
+},
+{
+  "_id": {
+    "$oid": "6b199ccac3cf50b739f2ac76"
+  },
+  "video_id": "v01",
+  "sentence_id": 40,
+  "besedilo": "Hvala.",
+  "stevilo_besed": 2,
+  "tip_teksta": "informativni prispevek",
+  "vir": "Spletna TV"
+},
+{
+  "_id": {
+    "$oid": "6b199ccac3cf50b739f2ac52"
+  },
+  "video_id": "v01",
+  "sentence_id": 4,
+  "besedilo": "Naš jedilnik bi moralo sestavljati pet obrokov dnevno, od katerih bi moral biti prvi obrok, zajtrk, najpomembnejši.",
+  "stevilo_besed": 21,
+  "tip_teksta": "informativni prispevek",
+  "vir": "Spletna TV"
+},
+{
+  "_id": {
+    "$oid": "6b199ccac3cf50b739f2ac61"
+  },
+  "video_id": "v01",
+  "sentence_id": 19,
+  "besedilo": "Ene so sirotkine beljekovine, kateri grejo zelo hitro v kri in apsorpcija je zelo, zelo visoka.",
+  "stevilo_besed": 19,
+  "tip_teksta": "informativni prispevek",
+  "vir": "Spletna TV"
+},
+{
+  "_id": {
+    "$oid": "6b199ccac3cf50b739f2ac77"
+  },
+  "video_id": "v01",
+  "sentence_id": 41,
+  "besedilo": "Hvala.",
+  "stevilo_besed": 2,
+  "tip_teksta": "informativni prispevek",
+  "vir": "Spletna TV"
+},
+{
+  "_id": {
+    "$oid": "6b199ccac3cf50b739f2ac51"
+  },
+  "video_id": "v01",
+  "sentence_id": 3,
+  "besedilo": "Tega se še predobro zavedajo vrhunski športniki.",
+  "stevilo_besed": 8,
+  "tip_teksta": "informativni prispevek",
+  "vir": "Spletna TV"
+},
+{
+  "_id": {
+    "$oid": "6b199ccac3cf50b739f2ac62"
+  },
+  "video_id": "v01",
+  "sentence_id": 20,
+  "besedilo": "Drugi so pa kazein.",
+  "stevilo_besed": 5,
+  "tip_teksta": "informativni prispevek",
+  "vir": "Spletna TV"
+},
+{
+  "_id": {
+    "$oid": "6b199ccac3cf50b739f2ac6d"
+  },
+  "video_id": "v01",
+  "sentence_id": 31,
+  "besedilo": "Žal tako pa če je.",
+  "stevilo_besed": 6,
+  "tip_teksta": "informativni prispevek",
+  "vir": "Spletna TV"
+},
+{
+  "_id": {
+    "$oid": "6b199ccac3cf50b739f2ac6f"
+  },
+  "video_id": "v01",
+  "sentence_id": 33,
+  "besedilo": "Med športno aktivnost je potrebno pitja.",
+  "stevilo_besed": 7,
+  "tip_teksta": "informativni prispevek",
+  "vir": "Spletna TV"
+},
+{
+  "_id": {
+    "$oid": "6b199ccac3cf50b739f2ac78"
+  },
+  "video_id": "v01",
+  "sentence_id": 42,
+  "besedilo": "Hvala.",
+  "stevilo_besed": 2,
+  "tip_teksta": "informativni prispevek",
+  "vir": "Spletna TV"
+},
+{
+  "_id": {
+    "$oid": "6b199ccac3cf50b739f2ac65"
+  },
+  "video_id": "v01",
+  "sentence_id": 23,
+  "besedilo": "Postavljamo tudi druge vrste beljekovine.",
+  "stevilo_besed": 6,
+  "tip_teksta": "informativni prispevek",
+  "vir": "Spletna TV"
+},
+{
+  "_id": {
+    "$oid": "6b199ccac3cf50b739f2ac66"
+  },
+  "video_id": "v01",
+  "sentence_id": 24,
+  "besedilo": "Zelo prisotne so tudi sojine, ki imajo zelo specifičeno kusa.",
+  "stevilo_besed": 12,
+  "tip_teksta": "informativni prispevek",
+  "vir": "Spletna TV"
+},
+{
+  "_id": {
+    "$oid": "6b199ccac3cf50b739f2ac68"
+  },
+  "video_id": "v01",
+  "sentence_id": 26,
+  "besedilo": "Železo je ena taka...ni uganka pri športniku, ampak je ena taka zadeva, ki se sami treneri pa nutricionisti, ki delajo v športu, zelo ukvarjajo z tema.",
+  "stevilo_besed": 35,
+  "tip_teksta": "informativni prispevek",
+  "vir": "Spletna TV"
+},
+{
+  "_id": {
+    "$oid": "6b199ccac3cf50b739f2ac69"
+  },
+  "video_id": "v01",
+  "sentence_id": 27,
+  "besedilo": "Zelo visoko pomankanje železa je v ženskih športnicah.",
+  "stevilo_besed": 9,
+  "tip_teksta": "informativni prispevek",
+  "vir": "Spletna TV"
+},
+{
+  "_id": {
+    "$oid": "6b199ccac3cf50b739f2ac6a"
+  },
+  "video_id": "v01",
+  "sentence_id": 28,
+  "besedilo": "Zakaj?",
+  "stevilo_besed": 2,
+  "tip_teksta": "informativni prispevek",
+  "vir": "Spletna TV"
+},
+{
+  "_id": {
+    "$oid": "6b199ccac3cf50b739f2ac6c"
+  },
+  "video_id": "v01",
+  "sentence_id": 30,
+  "besedilo": "Najboljše železo se nahaja v živilih živalskega izvora.",
+  "stevilo_besed": 9,
+  "tip_teksta": "informativni prispevek",
+  "vir": "Spletna TV"
+},
+{
+  "_id": {
+    "$oid": "6b199ccac3cf50b739f2ac73"
+  },
+  "video_id": "v01",
+  "sentence_id": 37,
+  "besedilo": "Za poklicne športnike je pravilen način prehranjevanja, prav toliko pomemben kot treningi.",
+  "stevilo_besed": 14,
+  "tip_teksta": "informativni prispevek",
+  "vir": "Spletna TV"
+},
+{
+  "_id": {
+    "$oid": "6b199ccac3cf50b739f2ac56"
+  },
+  "video_id": "v01",
+  "sentence_id": 8,
+  "besedilo": "Paziti moramo, da maščob zaužijemo najmanj, vendar so življenskega pomena, saj brez maščob, telo ne bi moglo sprejemati nekaterih zelo pomembnih vitaminov.",
+  "stevilo_besed": 27,
+  "tip_teksta": "informativni prispevek",
+  "vir": "Spletna TV"
+},
+{
+  "_id": {
+    "$oid": "6b199ccac3cf50b739f2ac75"
+  },
+  "video_id": "v01",
+  "sentence_id": 39,
+  "besedilo": "A če razmišljate o spremembah, ker bi bili radi bolj zdravi in bi se radi bolje počutili, naj bodo prav spremembe prehranjevalnih navad na začetku vašega seznama.",
+  "stevilo_besed": 30,
+  "tip_teksta": "informativni prispevek",
+  "vir": "Spletna TV"
+},
+{
+  "_id": {
+    "$oid": "6b199ccac3cf50b739f2ac4f"
+  },
+  "video_id": "v01",
+  "sentence_id": 1,
+  "besedilo": "Skrb za zdravje ne pomeni samo rednega ukvarjanja s športom.",
+  "stevilo_besed": 11,
+  "tip_teksta": "informativni prispevek",
+  "vir": "Spletna TV"
+},
+{
+  "_id": {
+    "$oid": "6b199ccac3cf50b739f2ac54"
+  },
+  "video_id": "v01",
+  "sentence_id": 6,
+  "besedilo": "Jedilnik pa mora biti sestavljen tako, da vsebuje vse tri osnovne prehranske spojine, ki jih telo upotrebuje.",
+  "stevilo_besed": 20,
+  "tip_teksta": "informativni prispevek",
+  "vir": "Spletna TV"
+},
+{
+  "_id": {
+    "$oid": "6b199ccac3cf50b739f2ac5a"
+  },
+  "video_id": "v01",
+  "sentence_id": 12,
+  "besedilo": "To so prehrana, ki vsebuje oglikove hidrate, kar pomeni, to je prehrana za energijo športnika, prehrana, ki vsebuje veljopovine, kar pomeni zelo obnovo višišnjih vlakenj in prehrana, ki vsebuje maščobe.",
+  "stevilo_besed": 38,
+  "tip_teksta": "informativni prispevek",
+  "vir": "Spletna TV"
+},
+{
+  "_id": {
+    "$oid": "6b199ccac3cf50b739f2ac5f"
+  },
+  "video_id": "v01",
+  "sentence_id": 17,
+  "besedilo": "Poznamo več vrst beljekovina.",
+  "stevilo_besed": 5,
+  "tip_teksta": "informativni prispevek",
+  "vir": "Spletna TV"
+},
+{
+  "_id": {
+    "$oid": "6b199ccac3cf50b739f2ac6b"
+  },
+  "video_id": "v01",
+  "sentence_id": 29,
+  "besedilo": "Prvič, zaradi mesečnega perila, po drugi strani pa večina ženskih športnic tudi ne je toliko veliko mesa kot sami moški.",
+  "stevilo_besed": 23,
+  "tip_teksta": "informativni prispevek",
+  "vir": "Spletna TV"
+},
+{
+  "_id": {
+    "$oid": "6b199ccac3cf50b739f2ac70"
+  },
+  "video_id": "v01",
+  "sentence_id": 34,
+  "besedilo": "Če je ta športna aktivnost daljša od 45 minut, je hidracija pomembna.",
+  "stevilo_besed": 14,
+  "tip_teksta": "informativni prispevek",
+  "vir": "Spletna TV"
+},
+{
+  "_id": {
+    "$oid": "6b199ccac3cf50b739f2ac50"
+  },
+  "video_id": "v01",
+  "sentence_id": 2,
+  "besedilo": "Zato, da bi bili čim bolj zdravi, je zelo pomembna tudi prehrana.",
+  "stevilo_besed": 15,
+  "tip_teksta": "informativni prispevek",
+  "vir": "Spletna TV"
+},
+{
+  "_id": {
+    "$oid": "6b199ccac3cf50b739f2ac5c"
+  },
+  "video_id": "v01",
+  "sentence_id": 14,
+  "besedilo": "Vrhunski in rekreativni športniki lahko posebijo tudi po športni prehrani.",
+  "stevilo_besed": 11,
+  "tip_teksta": "informativni prispevek",
+  "vir": "Spletna TV"
+},
+{
+  "_id": {
+    "$oid": "6b199ccac3cf50b739f2ac53"
+  },
+  "video_id": "v01",
+  "sentence_id": 5,
+  "besedilo": "Ta naj bi oseboval kar 40 odstotkov energijske vrednosti vseh obrokov.",
+  "stevilo_besed": 12,
+  "tip_teksta": "informativni prispevek",
+  "vir": "Spletna TV"
+},
+{
+  "_id": {
+    "$oid": "6b199cd5c3cf50b739f2acb2"
+  },
+  "video_id": "v02",
+  "sentence_id": 57,
+  "besedilo": "Kjer je dodatke pa uporabiti v časogradne?",
+  "stevilo_besed": 8,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Proteini.si"
+},
+{
+  "_id": {
+    "$oid": "6b199cd5c3cf50b739f2acb3"
+  },
+  "video_id": "v02",
+  "sentence_id": 58,
+  "besedilo": "To je zelo pomembno vprašanje.",
+  "stevilo_besed": 6,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Proteini.si"
+},
+{
+  "_id": {
+    "$oid": "6b199cd5c3cf50b739f2ac7a"
+  },
+  "video_id": "v02",
+  "sentence_id": 1,
+  "besedilo": "Si želiš pridobiti kvalitetno mišično maso, pa ne veš kako.",
+  "stevilo_besed": 12,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Proteini.si"
+},
+{
+  "_id": {
+    "$oid": "6b199cd5c3cf50b739f2ac7d"
+  },
+  "video_id": "v02",
+  "sentence_id": 4,
+  "besedilo": "Imaš vprašanje ali dilemo?",
+  "stevilo_besed": 5,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Proteini.si"
+},
+{
+  "_id": {
+    "$oid": "6b199cd5c3cf50b739f2ac83"
+  },
+  "video_id": "v02",
+  "sentence_id": 10,
+  "besedilo": "Ni to samo hujšanje.",
+  "stevilo_besed": 5,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Proteini.si"
+},
+{
+  "_id": {
+    "$oid": "6b199cd5c3cf50b739f2ac85"
+  },
+  "video_id": "v02",
+  "sentence_id": 12,
+  "besedilo": "Te zanima kaj jaz in kako trenirati, da boš pridobil mišično maso.",
+  "stevilo_besed": 14,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Proteini.si"
+},
+{
+  "_id": {
+    "$oid": "6b199cd5c3cf50b739f2ac7b"
+  },
+  "video_id": "v02",
+  "sentence_id": 2,
+  "besedilo": "Potem pa nujno gledalje.",
+  "stevilo_besed": 5,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Proteini.si"
+},
+{
+  "_id": {
+    "$oid": "6b199cd5c3cf50b739f2ac88"
+  },
+  "video_id": "v02",
+  "sentence_id": 15,
+  "besedilo": "Pri pridobivanju mišične mase je najbolj pomembno, da smo v kaloričnem presežku.",
+  "stevilo_besed": 14,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Proteini.si"
+},
+{
+  "_id": {
+    "$oid": "6b199cd5c3cf50b739f2acb6"
+  },
+  "video_id": "v02",
+  "sentence_id": 61,
+  "besedilo": "Trening za hujšanje in zgradno mišične mase sta načelom enaka.",
+  "stevilo_besed": 11,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Proteini.si"
+},
+{
+  "_id": {
+    "$oid": "6b199cd5c3cf50b739f2ac7e"
+  },
+  "video_id": "v02",
+  "sentence_id": 5,
+  "besedilo": "Piši mi še danes.",
+  "stevilo_besed": 5,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Proteini.si"
+},
+{
+  "_id": {
+    "$oid": "6b199cd5c3cf50b739f2aca6"
+  },
+  "video_id": "v02",
+  "sentence_id": 45,
+  "besedilo": "Ne smemo pa pozabiti tudi na vitamine in minerale, ki so ključnega pomenja za zdravo telo in za delovanje našega organizma.",
+  "stevilo_besed": 23,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Proteini.si"
+},
+{
+  "_id": {
+    "$oid": "6b199cd5c3cf50b739f2aca5"
+  },
+  "video_id": "v02",
+  "sentence_id": 44,
+  "besedilo": "Te so nujno potrebne za normalno delovanje hormonov, sodelujo pa tudi pri absorbciji vitaminov.",
+  "stevilo_besed": 16,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Proteini.si"
+},
+{
+  "_id": {
+    "$oid": "6b199cd5c3cf50b739f2acb1"
+  },
+  "video_id": "v02",
+  "sentence_id": 56,
+  "besedilo": "Če bomo pil z mlekom, potem bomo žal podaljšali čas absorbcije, če bomo pil pa z vodo, v tem primeru bo došla pa vsa hranila takoj v akri in v mišice.",
+  "stevilo_besed": 35,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Proteini.si"
+},
+{
+  "_id": {
+    "$oid": "6b199cd5c3cf50b739f2acc0"
+  },
+  "video_id": "v02",
+  "sentence_id": 71,
+  "besedilo": "Piši mi še danes.",
+  "stevilo_besed": 5,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Proteini.si"
+},
+{
+  "_id": {
+    "$oid": "6b199cd5c3cf50b739f2acc2"
+  },
+  "video_id": "v02",
+  "sentence_id": 73,
+  "besedilo": "TelevEnips Graj vič Jredino letin stranje perspektiv",
+  "stevilo_besed": 7,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Proteini.si"
+},
+{
+  "_id": {
+    "$oid": "6b199cd5c3cf50b739f2ac87"
+  },
+  "video_id": "v02",
+  "sentence_id": 14,
+  "besedilo": "A ja pa, da ne pozabim, da ne boš zabudil mojih naslednjih videov, se naroči na naš kanal, spodi, sti sen like, če imaš poprašanje, mi ga napiš v komentar in vemo v naslednjih videov ti bom odgovoril.",
+  "stevilo_besed": 46,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Proteini.si"
+},
+{
+  "_id": {
+    "$oid": "6b199cd5c3cf50b739f2ac9d"
+  },
+  "video_id": "v02",
+  "sentence_id": 36,
+  "besedilo": "Tako da kar pozapte tisto vprašanje, a lahko hujšam pa gradim na mišični masi.",
+  "stevilo_besed": 16,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Proteini.si"
+},
+{
+  "_id": {
+    "$oid": "6b199cd5c3cf50b739f2aca1"
+  },
+  "video_id": "v02",
+  "sentence_id": 40,
+  "besedilo": "So osnovni gradnik naših mišic, potreba po njih pa se razlikuje od posameznika do posameznika.",
+  "stevilo_besed": 17,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Proteini.si"
+},
+{
+  "_id": {
+    "$oid": "6b199cd5c3cf50b739f2acab"
+  },
+  "video_id": "v02",
+  "sentence_id": 50,
+  "besedilo": "Prehrana ne sme biti monotona.",
+  "stevilo_besed": 6,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Proteini.si"
+},
+{
+  "_id": {
+    "$oid": "6b199cd5c3cf50b739f2ac82"
+  },
+  "video_id": "v02",
+  "sentence_id": 9,
+  "besedilo": "Dijeta predvsem pomeni način prehranjevanja.",
+  "stevilo_besed": 6,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Proteini.si"
+},
+{
+  "_id": {
+    "$oid": "6b199cd5c3cf50b739f2ac86"
+  },
+  "video_id": "v02",
+  "sentence_id": 13,
+  "besedilo": "Potem nujno pogledaj ta video do konca.",
+  "stevilo_besed": 8,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Proteini.si"
+},
+{
+  "_id": {
+    "$oid": "6b199cd5c3cf50b739f2ac8c"
+  },
+  "video_id": "v02",
+  "sentence_id": 19,
+  "besedilo": "Moramo ločiti, kaj je telesna, kaj pa mišična masa.",
+  "stevilo_besed": 12,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Proteini.si"
+},
+{
+  "_id": {
+    "$oid": "6b199cd5c3cf50b739f2ac8f"
+  },
+  "video_id": "v02",
+  "sentence_id": 22,
+  "besedilo": "Če želiš mišično maso, boš moral torej vbrati drugačno pot.",
+  "stevilo_besed": 12,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Proteini.si"
+},
+{
+  "_id": {
+    "$oid": "6b199cd5c3cf50b739f2ac94"
+  },
+  "video_id": "v02",
+  "sentence_id": 27,
+  "besedilo": "Vse razen podarjenih mišic.",
+  "stevilo_besed": 5,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Proteini.si"
+},
+{
+  "_id": {
+    "$oid": "6b199cd5c3cf50b739f2ac99"
+  },
+  "video_id": "v02",
+  "sentence_id": 32,
+  "besedilo": "Ampak kalorični presežek zdrave in beljokovinsko polne hrane, ki bo gradila na mišični masi, ne na maščobni masi.",
+  "stevilo_besed": 21,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Proteini.si"
+},
+{
+  "_id": {
+    "$oid": "6b199cd5c3cf50b739f2aca9"
+  },
+  "video_id": "v02",
+  "sentence_id": 48,
+  "besedilo": "Prvo je to telesni tip, potem je višina, teža, starost in tako dalje.",
+  "stevilo_besed": 17,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Proteini.si"
+},
+{
+  "_id": {
+    "$oid": "6b199cd5c3cf50b739f2acbd"
+  },
+  "video_id": "v02",
+  "sentence_id": 68,
+  "besedilo": "Zdaj pa v akcijo.",
+  "stevilo_besed": 5,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Proteini.si"
+},
+{
+  "_id": {
+    "$oid": "6b199cd5c3cf50b739f2ac98"
+  },
+  "video_id": "v02",
+  "sentence_id": 31,
+  "besedilo": "V telo moraš vnašati ogromno kalorij, oziroma ustvariti kalorični presežek.",
+  "stevilo_besed": 12,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Proteini.si"
+},
+{
+  "_id": {
+    "$oid": "6b199cd5c3cf50b739f2aca2"
+  },
+  "video_id": "v02",
+  "sentence_id": 41,
+  "besedilo": "Ampak tako, ko sem povedal že v prejšnjem videu, približno 3 grame na kilogram telesne mase, tako boste gradili mišično maso.",
+  "stevilo_besed": 25,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Proteini.si"
+},
+{
+  "_id": {
+    "$oid": "6b199cd5c3cf50b739f2acb5"
+  },
+  "video_id": "v02",
+  "sentence_id": 60,
+  "besedilo": "Zdaj smo šliče s prehrano, ampak ker mišice narastijo, sam s prehranoj, ki je treba tudi malo potrenirati.",
+  "stevilo_besed": 22,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Proteini.si"
+},
+{
+  "_id": {
+    "$oid": "6b199cd5c3cf50b739f2acbf"
+  },
+  "video_id": "v02",
+  "sentence_id": 70,
+  "besedilo": "Imaš vprašanje ali dilemo?",
+  "stevilo_besed": 5,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Proteini.si"
+},
+{
+  "_id": {
+    "$oid": "6b199cd5c3cf50b739f2ac7f"
+  },
+  "video_id": "v02",
+  "sentence_id": 6,
+  "besedilo": "Na kaj prvo pomisliš pri besedi dieta?",
+  "stevilo_besed": 8,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Proteini.si"
+},
+{
+  "_id": {
+    "$oid": "6b199cd5c3cf50b739f2ac8e"
+  },
+  "video_id": "v02",
+  "sentence_id": 21,
+  "besedilo": "Ja, ampak ne mišične mase, dobili bomo maščobno maso.",
+  "stevilo_besed": 12,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Proteini.si"
+},
+{
+  "_id": {
+    "$oid": "6b199cd5c3cf50b739f2ac9e"
+  },
+  "video_id": "v02",
+  "sentence_id": 37,
+  "besedilo": "Ne, to ne gre, nikakor.",
+  "stevilo_besed": 8,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Proteini.si"
+},
+{
+  "_id": {
+    "$oid": "6b199cd5c3cf50b739f2aca7"
+  },
+  "video_id": "v02",
+  "sentence_id": 46,
+  "besedilo": "Razmer je med beljakovinami, uglikovih hidrati in maščobami, za izgradno mišične mase, je odvisno od vsakega posameznika.",
+  "stevilo_besed": 21,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Proteini.si"
+},
+{
+  "_id": {
+    "$oid": "6b199cd5c3cf50b739f2aca8"
+  },
+  "video_id": "v02",
+  "sentence_id": 47,
+  "besedilo": "Na to pa vplijo več faktorjev.",
+  "stevilo_besed": 7,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Proteini.si"
+},
+{
+  "_id": {
+    "$oid": "6b199cd5c3cf50b739f2acb0"
+  },
+  "video_id": "v02",
+  "sentence_id": 55,
+  "besedilo": "Ne izpostavim še eno zadevo in sicer, ko kopiti proteine z mlekom ali z vodo.",
+  "stevilo_besed": 17,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Proteini.si"
+},
+{
+  "_id": {
+    "$oid": "6b199cd5c3cf50b739f2ac89"
+  },
+  "video_id": "v02",
+  "sentence_id": 16,
+  "besedilo": "To pomeni, da pojemo več kot porabimo.",
+  "stevilo_besed": 9,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Proteini.si"
+},
+{
+  "_id": {
+    "$oid": "6b199cd5c3cf50b739f2ac93"
+  },
+  "video_id": "v02",
+  "sentence_id": 26,
+  "besedilo": "Probej, pa boš videl, kaj bo.",
+  "stevilo_besed": 9,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Proteini.si"
+},
+{
+  "_id": {
+    "$oid": "6b199cd5c3cf50b739f2acaa"
+  },
+  "video_id": "v02",
+  "sentence_id": 49,
+  "besedilo": "Če te pa zanima kaj več, me lahko kontaktiraš z veseljem in ti pomagal.",
+  "stevilo_besed": 16,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Proteini.si"
+},
+{
+  "_id": {
+    "$oid": "6b199cd5c3cf50b739f2acbe"
+  },
+  "video_id": "v02",
+  "sentence_id": 69,
+  "besedilo": "Vsekakor vse to ni lahko, je pa siguran bolj zabavan, kako išati.",
+  "stevilo_besed": 15,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Proteini.si"
+},
+{
+  "_id": {
+    "$oid": "6b199cd5c3cf50b739f2ac7c"
+  },
+  "video_id": "v02",
+  "sentence_id": 3,
+  "besedilo": "Življa, sem Janne Koprivlikar, proteidi.si svetovalec in fitness trener.",
+  "stevilo_besed": 12,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Proteini.si"
+},
+{
+  "_id": {
+    "$oid": "6b199cd5c3cf50b739f2ac8d"
+  },
+  "video_id": "v02",
+  "sentence_id": 20,
+  "besedilo": "Če čez dan za malico jemo burek, zvečer pa pre televizijo sedemo s čipsom, bomo dobili maso.",
+  "stevilo_besed": 20,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Proteini.si"
+},
+{
+  "_id": {
+    "$oid": "6b199cd5c3cf50b739f2ac91"
+  },
+  "video_id": "v02",
+  "sentence_id": 24,
+  "besedilo": "Najprej masa in pol definicija.",
+  "stevilo_besed": 6,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Proteini.si"
+},
+{
+  "_id": {
+    "$oid": "6b199cd5c3cf50b739f2ac95"
+  },
+  "video_id": "v02",
+  "sentence_id": 28,
+  "besedilo": "Najprej moraš pravilno zmanjšati telesno maščobo in potem dodajati kvalitetne kalorije.",
+  "stevilo_besed": 12,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Proteini.si"
+},
+{
+  "_id": {
+    "$oid": "6b199cd5c3cf50b739f2aca3"
+  },
+  "video_id": "v02",
+  "sentence_id": 42,
+  "besedilo": "Kar se tiče glikovih hidratov, nam ti ne dajajo samo dovolj energije, ki jo rabimo za intenzivni trening, ampak pomagajo tudi pri prebavi beljakovin in dopolnujejo mišični glikogen.",
+  "stevilo_besed": 32,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Proteini.si"
+},
+{
+  "_id": {
+    "$oid": "6b199cd5c3cf50b739f2acaf"
+  },
+  "video_id": "v02",
+  "sentence_id": 54,
+  "besedilo": "Priporočam ti gainer Profimas, ampak popi ga izključno po treningu zmešanja z vodo.",
+  "stevilo_besed": 15,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Proteini.si"
+},
+{
+  "_id": {
+    "$oid": "6b199cd5c3cf50b739f2acbb"
+  },
+  "video_id": "v02",
+  "sentence_id": 66,
+  "besedilo": "Deljeni treningi, ki vključujejo od eno do dve mišične skupile, pa so primerni za bolj napredne.",
+  "stevilo_besed": 19,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Proteini.si"
+},
+{
+  "_id": {
+    "$oid": "6b199cd5c3cf50b739f2acc1"
+  },
+  "video_id": "v02",
+  "sentence_id": 72,
+  "besedilo": "Svoje vprašanje pa lahko zastaviš tudi našim svetovalicom v naših šopih.",
+  "stevilo_besed": 12,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Proteini.si"
+},
+{
+  "_id": {
+    "$oid": "6b199cd5c3cf50b739f2ac84"
+  },
+  "video_id": "v02",
+  "sentence_id": 11,
+  "besedilo": "Kakšno dijeto imamo izbrali pa je stvar vsakega posameznika in njegovega cilja.",
+  "stevilo_besed": 13,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Proteini.si"
+},
+{
+  "_id": {
+    "$oid": "6b199cd5c3cf50b739f2ac9c"
+  },
+  "video_id": "v02",
+  "sentence_id": 35,
+  "besedilo": "In naj še upozorim, mišic nikakor ne moremo graditi na kaloričnem primanklaju.",
+  "stevilo_besed": 14,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Proteini.si"
+},
+{
+  "_id": {
+    "$oid": "6b199cd5c3cf50b739f2aca4"
+  },
+  "video_id": "v02",
+  "sentence_id": 43,
+  "besedilo": "Zelo pomembno makrohranilo pa so tudi maščobe, seveda najprej vladujejo zdrave maščobe.",
+  "stevilo_besed": 14,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Proteini.si"
+},
+{
+  "_id": {
+    "$oid": "6b199cd5c3cf50b739f2acbc"
+  },
+  "video_id": "v02",
+  "sentence_id": 67,
+  "besedilo": "Zdaj veš, kako se prekranjevati in kako trenirati.",
+  "stevilo_besed": 10,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Proteini.si"
+},
+{
+  "_id": {
+    "$oid": "6b199cd5c3cf50b739f2ac8b"
+  },
+  "video_id": "v02",
+  "sentence_id": 18,
+  "besedilo": "Ampak je zelo pomembno, kaj pojemo.",
+  "stevilo_besed": 8,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Proteini.si"
+},
+{
+  "_id": {
+    "$oid": "6b199cd5c3cf50b739f2ac92"
+  },
+  "video_id": "v02",
+  "sentence_id": 25,
+  "besedilo": "Eh, napaka.",
+  "stevilo_besed": 4,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Proteini.si"
+},
+{
+  "_id": {
+    "$oid": "6b199cd5c3cf50b739f2ac9a"
+  },
+  "video_id": "v02",
+  "sentence_id": 33,
+  "besedilo": "Samo za predstavo, ali si predstavlja špet obrokov s 300 gramov mesa, 50 gramov riža, pa še zelenjavo, ni to najbolj enostaven.",
+  "stevilo_besed": 27,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Proteini.si"
+},
+{
+  "_id": {
+    "$oid": "6b199cd5c3cf50b739f2ac9f"
+  },
+  "video_id": "v02",
+  "sentence_id": 38,
+  "besedilo": "Verjetno te zanima, kakšna je prava količina proteinov, glikovih hidratov, maščob, vitaminov in mineralov, ki so potrebni za graditu mišične mase.",
+  "stevilo_besed": 27,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Proteini.si"
+},
+{
+  "_id": {
+    "$oid": "6b199cd5c3cf50b739f2aca0"
+  },
+  "video_id": "v02",
+  "sentence_id": 39,
+  "besedilo": "Beljakovine so najbolj pomembno makrohranilo pri vsaki dijeti, tako spojševalni kot pri dijeti za pridobivanje mišične mase.",
+  "stevilo_besed": 19,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Proteini.si"
+},
+{
+  "_id": {
+    "$oid": "6b199cd5c3cf50b739f2acac"
+  },
+  "video_id": "v02",
+  "sentence_id": 51,
+  "besedilo": "To je pomeni, da ne morate vsak danes, samo piščanca ali špa brokoli.",
+  "stevilo_besed": 16,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Proteini.si"
+},
+{
+  "_id": {
+    "$oid": "6b199cd5c3cf50b739f2ac96"
+  },
+  "video_id": "v02",
+  "sentence_id": 29,
+  "besedilo": "Tako boš dobil na mišični mase, drugače žal ne gre.",
+  "stevilo_besed": 12,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Proteini.si"
+},
+{
+  "_id": {
+    "$oid": "6b199cd5c3cf50b739f2ac97"
+  },
+  "video_id": "v02",
+  "sentence_id": 30,
+  "besedilo": "Dieta za gradno mišične mase ni enostavna.",
+  "stevilo_besed": 8,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Proteini.si"
+},
+{
+  "_id": {
+    "$oid": "6b199cd5c3cf50b739f2acad"
+  },
+  "video_id": "v02",
+  "sentence_id": 52,
+  "besedilo": "Priporočam, da svojo prehrano obogatiša z različnimi viri beljakovin, maščob in uglikovih hidrati.",
+  "stevilo_besed": 16,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Proteini.si"
+},
+{
+  "_id": {
+    "$oid": "6b199cd5c3cf50b739f2acb4"
+  },
+  "video_id": "v02",
+  "sentence_id": 59,
+  "besedilo": "Nujno morate vključati vitamine, omega-3 maščobne kisline, proteine, gainer, BCA aminokisline, kreatin, pa prevor kot izdelk.",
+  "stevilo_besed": 25,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Proteini.si"
+},
+{
+  "_id": {
+    "$oid": "6b199cd5c3cf50b739f2acb7"
+  },
+  "video_id": "v02",
+  "sentence_id": 62,
+  "besedilo": "Razlikujete se le v intervalih posameznih vaj in težah.",
+  "stevilo_besed": 10,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Proteini.si"
+},
+{
+  "_id": {
+    "$oid": "6b199cd5c3cf50b739f2acb8"
+  },
+  "video_id": "v02",
+  "sentence_id": 63,
+  "besedilo": "Trening za mišično mase nama posamezne vaje sa štirimi seti od šest do dvanaj spodobitov.",
+  "stevilo_besed": 16,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Proteini.si"
+},
+{
+  "_id": {
+    "$oid": "6b199cd5c3cf50b739f2acb9"
+  },
+  "video_id": "v02",
+  "sentence_id": 64,
+  "besedilo": "Pomembno je tudi, da se odločimo za pravilan sistem treninga, ali je to celo telo ali pa deljen trening.",
+  "stevilo_besed": 22,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Proteini.si"
+},
+{
+  "_id": {
+    "$oid": "6b199cd5c3cf50b739f2ac81"
+  },
+  "video_id": "v02",
+  "sentence_id": 8,
+  "besedilo": "Prehrana in vadba pa nista zmeraj povezana z izgubo telesne mase in hujšanjem, ampak tudi z izgradno mišične mase.",
+  "stevilo_besed": 21,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Proteini.si"
+},
+{
+  "_id": {
+    "$oid": "6b199cd5c3cf50b739f2ac8a"
+  },
+  "video_id": "v02",
+  "sentence_id": 17,
+  "besedilo": "Ampak to ne pomeni, da lahko pojemo vse, kar nam pride pod roke.",
+  "stevilo_besed": 16,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Proteini.si"
+},
+{
+  "_id": {
+    "$oid": "6b199cd5c3cf50b739f2acae"
+  },
+  "video_id": "v02",
+  "sentence_id": 53,
+  "besedilo": "Verjetno boš imel velike težave z uživanjem takšne količine hrane, zato ti predlagam, da v svojo prehrano vključiš proteinske šejke, lahko pa tudi gainer z razmerjem ena protejena.",
+  "stevilo_besed": 32,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Proteini.si"
+},
+{
+  "_id": {
+    "$oid": "6b199cd5c3cf50b739f2acba"
+  },
+  "video_id": "v02",
+  "sentence_id": 65,
+  "besedilo": "Trening, ki vključuje celotno telo pri vsakem treningu, je bolj primeren za začetnike.",
+  "stevilo_besed": 16,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Proteini.si"
+},
+{
+  "_id": {
+    "$oid": "6b199cd5c3cf50b739f2ac80"
+  },
+  "video_id": "v02",
+  "sentence_id": 7,
+  "besedilo": "Verjeta na hujšanje.",
+  "stevilo_besed": 4,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Proteini.si"
+},
+{
+  "_id": {
+    "$oid": "6b199cd5c3cf50b739f2ac90"
+  },
+  "video_id": "v02",
+  "sentence_id": 23,
+  "besedilo": "Moral boš na dijeto za mišično maso in sicer v kombinaciji z ustreznim treningom.",
+  "stevilo_besed": 15,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Proteini.si"
+},
+{
+  "_id": {
+    "$oid": "6b199cd5c3cf50b739f2ac9b"
+  },
+  "video_id": "v02",
+  "sentence_id": 34,
+  "besedilo": "Kalorično ravnovesje pri vsakem posamezniku različno, ampak nekako naj bi začelo 10-15% kaloričnega suficita.",
+  "stevilo_besed": 19,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Proteini.si"
+},
+{
+  "_id": {
+    "$oid": "6b199cdfc3cf50b739f2acd8"
+  },
+  "video_id": "v03",
+  "sentence_id": 22,
+  "besedilo": "Zato so mišice res tiste, ki vam bodo pomagale pri nadgradni hitrosti, manjši zmožnosti nekih poškod, večjemu žitku in tako dalje.",
+  "stevilo_besed": 25,
+  "tip_teksta": "izobraževalni video",
+  "vir": "YouTube"
+},
+{
+  "_id": {
+    "$oid": "6b199cdfc3cf50b739f2acc6"
+  },
+  "video_id": "v03",
+  "sentence_id": 4,
+  "besedilo": "Ko govorimo o absorci sile, seveda mišice pomagajo pri absorciji samih sil, ki se zgodijo pri teku in nam pomagajo to, da to silo, ki smo absorbirali, lahko prenesemo vsak nadaljni korak.",
+  "stevilo_besed": 38,
+  "tip_teksta": "izobraževalni video",
+  "vir": "YouTube"
+},
+{
+  "_id": {
+    "$oid": "6b199cdfc3cf50b739f2acd4"
+  },
+  "video_id": "v03",
+  "sentence_id": 18,
+  "besedilo": "Tisti, ki so začetniki, vam res to popriporočam, da razumete, da vaše mišice še niso toliko dobro, ker plene, da bodo lahko apsorbirale sile, ki se priteko zgodijo in zaradi tega tudi je potrebno opoštevati nekako pametno doziran nekako treningov, izbora načina podlage, hitrosti in tako dalje.",
+  "stevilo_besed": 57,
+  "tip_teksta": "izobraževalni video",
+  "vir": "YouTube"
+},
+{
+  "_id": {
+    "$oid": "6b199cdfc3cf50b739f2acd2"
+  },
+  "video_id": "v03",
+  "sentence_id": 16,
+  "besedilo": "Zdaj imamo recimo na dveh strani.",
+  "stevilo_besed": 7,
+  "tip_teksta": "izobraževalni video",
+  "vir": "YouTube"
+},
+{
+  "_id": {
+    "$oid": "6b199cdfc3cf50b739f2acd9"
+  },
+  "video_id": "v03",
+  "sentence_id": 23,
+  "besedilo": "In še zadnja stvar, ki je pomembna, šipka elastika, močnejša elastika.",
+  "stevilo_besed": 15,
+  "tip_teksta": "izobraževalni video",
+  "vir": "YouTube"
+},
+{
+  "_id": {
+    "$oid": "6b199cdfc3cf50b739f2acdf"
+  },
+  "video_id": "v03",
+  "sentence_id": 29,
+  "besedilo": "Tako da, če naredim kratek pozetek, tek je pliometrično gibanje, upoštevjate treba silo pristanka, upoštevjate treba to, da so mišice deluje kot elastike, močnejše mišice, šipkejše mišice, kakšna je togost odarca, togost je pomembna.",
+  "stevilo_besed": 44,
+  "tip_teksta": "izobraževalni video",
+  "vir": "YouTube"
+},
+{
+  "_id": {
+    "$oid": "6b199cdfc3cf50b739f2acc9"
+  },
+  "video_id": "v03",
+  "sentence_id": 7,
+  "besedilo": "Dam recimo za primer.",
+  "stevilo_besed": 5,
+  "tip_teksta": "izobraževalni video",
+  "vir": "YouTube"
+},
+{
+  "_id": {
+    "$oid": "6b199cdfc3cf50b739f2acc5"
+  },
+  "video_id": "v03",
+  "sentence_id": 3,
+  "besedilo": "Kaj delajo mišice pri teh delih? oziroma prasamen teku.",
+  "stevilo_besed": 11,
+  "tip_teksta": "izobraževalni video",
+  "vir": "YouTube"
+},
+{
+  "_id": {
+    "$oid": "6b199cdfc3cf50b739f2acd0"
+  },
+  "video_id": "v03",
+  "sentence_id": 14,
+  "besedilo": "Torej, šipkajše elastike pomeni nekak šipkajše mišice, močnejše elastike pomeni močnejše mišice.",
+  "stevilo_besed": 15,
+  "tip_teksta": "izobraževalni video",
+  "vir": "YouTube"
+},
+{
+  "_id": {
+    "$oid": "6b199cdfc3cf50b739f2ace0"
+  },
+  "video_id": "v03",
+  "sentence_id": 30,
+  "besedilo": "In upoštevjate te nasvete, ki vam jih delim, zato da boste lažje zbirali, kako napredved, ne kakšen či napredved, pa kakšne vaje dejansko izvajati, kakšen trening moči izvajati, da boste lahko, seveda, na dolgi rok tekl, bolj učinkovito.",
+  "stevilo_besed": 49,
+  "tip_teksta": "izobraževalni video",
+  "vir": "YouTube"
+},
+{
+  "_id": {
+    "$oid": "6b199cdfc3cf50b739f2acce"
+  },
+  "video_id": "v03",
+  "sentence_id": 12,
+  "besedilo": "Ampak zakaj vas vse to učim?",
+  "stevilo_besed": 7,
+  "tip_teksta": "izobraževalni video",
+  "vir": "YouTube"
+},
+{
+  "_id": {
+    "$oid": "6b199cdfc3cf50b739f2acdc"
+  },
+  "video_id": "v03",
+  "sentence_id": 26,
+  "besedilo": "Togosti je v bistvu način tega, ko enkrat pristanemo v tla, se mišice dejansko začneva steguati.",
+  "stevilo_besed": 19,
+  "tip_teksta": "izobraževalni video",
+  "vir": "YouTube"
+},
+{
+  "_id": {
+    "$oid": "6b199cdfc3cf50b739f2acdd"
+  },
+  "video_id": "v03",
+  "sentence_id": 27,
+  "besedilo": "Bel toge mišice so tiste, ki nam pomagajo, da lahko udarimo z večjo silo v tla, ker udarimo lahko z večjo silo v tla, lahko pričakujemo tudi nekaj hitrejši odzivni čest, hitrejša hitrost in dejansko lahko bolj šteče. ali pa tle tečemo, celo v tem odkorečem.",
+  "stevilo_besed": 54,
+  "tip_teksta": "izobraževalni video",
+  "vir": "YouTube"
+},
+{
+  "_id": {
+    "$oid": "6b199cdfc3cf50b739f2acde"
+  },
+  "video_id": "v03",
+  "sentence_id": 28,
+  "besedilo": "Tiste menj toge mišice so pa tiste, ki niso toliko navajene zopet na neko močno absorpcijo sil in je potrebno upoštevjati rano ta dejavnik togosti, ki vam lahko pomaga izbirati, ali sem jaz zdaj res dober pripravljen, lahko tečem hiter ali pa se mogoče še ne to pripravljam, pa tečem bolj počas, se uvajam v tek in podobno.",
+  "stevilo_besed": 65,
+  "tip_teksta": "izobraževalni video",
+  "vir": "YouTube"
+},
+{
+  "_id": {
+    "$oid": "6b199cdfc3cf50b739f2acda"
+  },
+  "video_id": "v03",
+  "sentence_id": 24,
+  "besedilo": "Če govorimo o šipki elastiki, pa močnejši je ena stvar, da je zelo podobna objema.",
+  "stevilo_besed": 18,
+  "tip_teksta": "izobraževalni video",
+  "vir": "YouTube"
+},
+{
+  "_id": {
+    "$oid": "6b199cdfc3cf50b739f2acca"
+  },
+  "video_id": "v03",
+  "sentence_id": 8,
+  "besedilo": "Elastiko, če povlečem narazen, se raztegne, v neki fazi, če držim, bo ostala vse raztegnena in potem, če začne spuščati skupaj, se bo elastika skrčila.",
+  "stevilo_besed": 33,
+  "tip_teksta": "izobraževalni video",
+  "vir": "YouTube"
+},
+{
+  "_id": {
+    "$oid": "6b199cdfc3cf50b739f2acd7"
+  },
+  "video_id": "v03",
+  "sentence_id": 21,
+  "besedilo": "In vsak tekač, ne glede na to, ali si začetnik ali pa nekoliko vrhunski rekreativc, uporablja pliometrično gibanje pri samem teku.",
+  "stevilo_besed": 25,
+  "tip_teksta": "izobraževalni video",
+  "vir": "YouTube"
+},
+{
+  "_id": {
+    "$oid": "6b199cdfc3cf50b739f2acd1"
+  },
+  "video_id": "v03",
+  "sentence_id": 15,
+  "besedilo": "In do tega prehajate, zakaj je todi treninke moči pomemben, ki vam lahko pomaga zgraditi močnejše mišice, ki vam bodo pomagale pri boljšem, varnemšem, seveda, teku.",
+  "stevilo_besed": 33,
+  "tip_teksta": "izobraževalni video",
+  "vir": "YouTube"
+},
+{
+  "_id": {
+    "$oid": "6b199cdfc3cf50b739f2acd6"
+  },
+  "video_id": "v03",
+  "sentence_id": 20,
+  "besedilo": "In ker je tek pliometrično gibanje, ki se spet vračamo na začetek, to pomeni, da pliometrija pomeni, da odrinem z ene noge in pristanem na drugo in ko se enako dogaja tudi priteko, ko z ene noge odrinemo in pristanemo na drugo, gre za pliometrično gibanje.",
+  "stevilo_besed": 53,
+  "tip_teksta": "izobraževalni video",
+  "vir": "YouTube"
+},
+{
+  "_id": {
+    "$oid": "6b199cdfc3cf50b739f2acc3"
+  },
+  "video_id": "v03",
+  "sentence_id": 1,
+  "besedilo": "Tekači, tekačice, v videu, ki se nadaljuje, boste zvedali zelo pomembne pa koristne informacije, ki vam bodo pomagali razumeti, zakaj je potrebna izvedba treninga moči, kaj je pliometrično gibanje, kaj je elastično vezivno tkivo, pa kaj je amortizacija.",
+  "stevilo_besed": 48,
+  "tip_teksta": "izobraževalni video",
+  "vir": "YouTube"
+},
+{
+  "_id": {
+    "$oid": "6b199cdfc3cf50b739f2accc"
+  },
+  "video_id": "v03",
+  "sentence_id": 10,
+  "besedilo": "In če pogledamo recimo zdaj, kaj se zgodi, ko pristanemo z ene noge na drugo.",
+  "stevilo_besed": 18,
+  "tip_teksta": "izobraževalni video",
+  "vir": "YouTube"
+},
+{
+  "_id": {
+    "$oid": "6b199cdfc3cf50b739f2accf"
+  },
+  "video_id": "v03",
+  "sentence_id": 13,
+  "besedilo": "Učim vas zaradi tega, da boste razumeli, da obstajajo šipkajše elastike, pa obstajajo močnejše elastike in čist naš drugačni prinašan telesov.",
+  "stevilo_besed": 25,
+  "tip_teksta": "izobraževalni video",
+  "vir": "YouTube"
+},
+{
+  "_id": {
+    "$oid": "6b199cdfc3cf50b739f2acdb"
+  },
+  "video_id": "v03",
+  "sentence_id": 25,
+  "besedilo": "Govorimo o togosti.",
+  "stevilo_besed": 4,
+  "tip_teksta": "izobraževalni video",
+  "vir": "YouTube"
+},
+{
+  "_id": {
+    "$oid": "6b199cdfc3cf50b739f2ace1"
+  },
+  "video_id": "v03",
+  "sentence_id": 31,
+  "besedilo": "Ej, če sem te pripričal, da nekaj vem v teku, te je tudi vaben, da se lahko prijaviš na moje spletne programe o teku, ker imam dejansko dva, spletna desetka, pa program tekač, ki vam boste pomagali nadgraditi ravno to, kar vam ogovorim, izboljšala vam bo stabilnost, moč, to je pa tisto, o čemer je pomembno, da je del vsakega tekačkega treninga, kar vam bo pomagal na predvod na samem teku.",
+  "stevilo_besed": 87,
+  "tip_teksta": "izobraževalni video",
+  "vir": "YouTube"
+},
+{
+  "_id": {
+    "$oid": "6b199cdfc3cf50b739f2acc4"
+  },
+  "video_id": "v03",
+  "sentence_id": 2,
+  "besedilo": "Zdaj, če pogledamo sam pretekl, kaj se dejansko pretekl zgodi, ko pristanemo ne na nogo, se sila absorcija zgodi, potrebno je to silo absorbirati in jo prinesi vsak nadaljni tekaški korak.",
+  "stevilo_besed": 37,
+  "tip_teksta": "izobraževalni video",
+  "vir": "YouTube"
+},
+{
+  "_id": {
+    "$oid": "6b199cdfc3cf50b739f2acc7"
+  },
+  "video_id": "v03",
+  "sentence_id": 5,
+  "besedilo": "In ko omenjam elastično vezivno tkivo, dejansko naše telo je elastika, deluje kot elastika in bom dal samo za primer, kaj se zgodi, ko pristanemo z našimi mišicami, ki deluje kot elastika.",
+  "stevilo_besed": 38,
+  "tip_teksta": "izobraževalni video",
+  "vir": "YouTube"
+},
+{
+  "_id": {
+    "$oid": "6b199cdfc3cf50b739f2acd5"
+  },
+  "video_id": "v03",
+  "sentence_id": 19,
+  "besedilo": "Tisti, ki ste bolj napredni, verjamem, da imate že neki več mišic in vam lahko te mišice dejansko apsorbirajo večjo silo, hitrejšo hitrost lahko prezvedete, dlje časa lahko tečete za hitrejšo hitrostjo in to je tisto, kar je dejansko seveda pomembno.",
+  "stevilo_besed": 48,
+  "tip_teksta": "izobraževalni video",
+  "vir": "YouTube"
+},
+{
+  "_id": {
+    "$oid": "6b199cdfc3cf50b739f2acc8"
+  },
+  "video_id": "v03",
+  "sentence_id": 6,
+  "besedilo": "V rokah nam dejansko dve elastike, ena je šipkejša, ena je močnejša.",
+  "stevilo_besed": 15,
+  "tip_teksta": "izobraževalni video",
+  "vir": "YouTube"
+},
+{
+  "_id": {
+    "$oid": "6b199cdfc3cf50b739f2acd3"
+  },
+  "video_id": "v03",
+  "sentence_id": 17,
+  "besedilo": "Na eni strani imamo začetnike, na drugi strani imamo malo bolj vrhunske tekače, ali pa reči rekreativce.",
+  "stevilo_besed": 20,
+  "tip_teksta": "izobraževalni video",
+  "vir": "YouTube"
+},
+{
+  "_id": {
+    "$oid": "6b199cdfc3cf50b739f2accb"
+  },
+  "video_id": "v03",
+  "sentence_id": 9,
+  "besedilo": "In čist naši dragačni pa našem telesu, ko je govora o gibanju, o absorciji silov, o prezvodnji muči in tako dalje.",
+  "stevilo_besed": 25,
+  "tip_teksta": "izobraževalni video",
+  "vir": "YouTube"
+},
+{
+  "_id": {
+    "$oid": "6b199cdfc3cf50b739f2accd"
+  },
+  "video_id": "v03",
+  "sentence_id": 11,
+  "besedilo": "Zaradi same absorcije sil, se dejansko, ko udarimo ob tla, se mišice začnejo raztegvati, torej se raztegnejo, absorbirajo torej silo in potem zaradi te sile, ki se absorbirajo, se one skrčijo in ponudijo neko silo, ki nam dejansko pomaga lahko pri samem teku.",
+  "stevilo_besed": 52,
+  "tip_teksta": "izobraževalni video",
+  "vir": "YouTube"
+},
+{
+  "_id": {
+    "$oid": "6b199ce7c3cf50b739f2ace7"
+  },
+  "video_id": "v04",
+  "sentence_id": 6,
+  "besedilo": "Jaz sem Ana, sem magistrica kinezijologije in dan s tabo razglabljam o skeletni mišici v povezavi z našim imunskim sistemem.",
+  "stevilo_besed": 22,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Stamina.project"
+},
+{
+  "_id": {
+    "$oid": "6b199ce7c3cf50b739f2acf8"
+  },
+  "video_id": "v04",
+  "sentence_id": 23,
+  "besedilo": "Vsak imunski odziv, od tvorbe proti teles do aktivacije te celic, zahteva določeno energijo.",
+  "stevilo_besed": 17,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Stamina.project"
+},
+{
+  "_id": {
+    "$oid": "6b199ce7c3cf50b739f2ad02"
+  },
+  "video_id": "v04",
+  "sentence_id": 33,
+  "besedilo": "Redna miščna aktivacija izboljšuje inzulinska občutljivost in s tem zmanjšuje presnovni stres, v katerem mora naš imunski sistem del vod.",
+  "stevilo_besed": 22,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Stamina.project"
+},
+{
+  "_id": {
+    "$oid": "6b199ce7c3cf50b739f2acf1"
+  },
+  "video_id": "v04",
+  "sentence_id": 16,
+  "besedilo": "Prvi je Interleukin 6, ki se sprošča iz mišice med gibanjem.",
+  "stevilo_besed": 13,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Stamina.project"
+},
+{
+  "_id": {
+    "$oid": "6b199ce7c3cf50b739f2acf5"
+  },
+  "video_id": "v04",
+  "sentence_id": 20,
+  "besedilo": "Mišično izločenje miokini sodelujejo pr uravnavanju unetnega odziva, zboljšanju delovanja prirojenega in pridobljenega imunskega sistema, komunikaciji med imunski sistemom in pa našo prasnovo.",
+  "stevilo_besed": 26,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Stamina.project"
+},
+{
+  "_id": {
+    "$oid": "6b199ce7c3cf50b739f2acf6"
+  },
+  "video_id": "v04",
+  "sentence_id": 21,
+  "besedilo": "Močna, aktivna mišica pomeni drugačno signalno okolje v našem telesu.",
+  "stevilo_besed": 12,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Stamina.project"
+},
+{
+  "_id": {
+    "$oid": "6b199ce7c3cf50b739f2ad07"
+  },
+  "video_id": "v04",
+  "sentence_id": 38,
+  "besedilo": "Raziskave kažejo, da redna vadba z nekim uporom, se pravi vadba za moč in ohranjanje mišične mase, prispeva ta k nižjim bazalnim vnetnim markerjem in bolj uravnotežnemu imunskemu profilu.",
+  "stevilo_besed": 33,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Stamina.project"
+},
+{
+  "_id": {
+    "$oid": "6b199ce7c3cf50b739f2ad03"
+  },
+  "video_id": "v04",
+  "sentence_id": 34,
+  "besedilo": "Ne gre za neko klasično kurjenje kalorij, ampak za ustvarjanje notranjega okolja, ker imunski odziv ni stalno na robu preobremenite.",
+  "stevilo_besed": 23,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Stamina.project"
+},
+{
+  "_id": {
+    "$oid": "6b199ce7c3cf50b739f2ad06"
+  },
+  "video_id": "v04",
+  "sentence_id": 37,
+  "besedilo": "In prav kronično nizko vnetje je eden največjih sovražnikov dolgoročnega zdravja.",
+  "stevilo_besed": 12,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Stamina.project"
+},
+{
+  "_id": {
+    "$oid": "6b199ce7c3cf50b739f2ad0e"
+  },
+  "video_id": "v04",
+  "sentence_id": 45,
+  "besedilo": "Močna skeletna mišica izboljšuje signalno komunikacijo v telesu, podpira energetske potrebe imunskega odziva, pomaga uravnavati vnetje, prispeva ka presnovni stabilnosti.",
+  "stevilo_besed": 24,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Stamina.project"
+},
+{
+  "_id": {
+    "$oid": "6b199ce7c3cf50b739f2ad0f"
+  },
+  "video_id": "v04",
+  "sentence_id": 46,
+  "besedilo": "In to velja skozi celotno življenjsko obdobje.",
+  "stevilo_besed": 8,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Stamina.project"
+},
+{
+  "_id": {
+    "$oid": "6b199ce7c3cf50b739f2ad10"
+  },
+  "video_id": "v04",
+  "sentence_id": 47,
+  "besedilo": "To ni nek biohacking, to je čista biologija.",
+  "stevilo_besed": 10,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Stamina.project"
+},
+{
+  "_id": {
+    "$oid": "6b199ce7c3cf50b739f2ad11"
+  },
+  "video_id": "v04",
+  "sentence_id": 48,
+  "besedilo": "Imunski sistem ne rabne skončnih dodatkov, stimulansov ali pa obljub o hitri odpornosti.",
+  "stevilo_besed": 15,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Stamina.project"
+},
+{
+  "_id": {
+    "$oid": "6b199ce7c3cf50b739f2ad15"
+  },
+  "video_id": "v04",
+  "sentence_id": 52,
+  "besedilo": "Ne zato, ker bi bila mišica rešitu za vse, ampak zato, ker brez nje imunski sistem deluje v slabih okoliščinah. in telo si vedno zapomne, v kajšnih okoliščinah mora del vod.",
+  "stevilo_besed": 37,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Stamina.project"
+},
+{
+  "_id": {
+    "$oid": "6b199ce7c3cf50b739f2aceb"
+  },
+  "video_id": "v04",
+  "sentence_id": 10,
+  "besedilo": "Dolga desetletja smo mišica razumeli predvsem kot mehanski sistem zagibanje.",
+  "stevilo_besed": 11,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Stamina.project"
+},
+{
+  "_id": {
+    "$oid": "6b199ce7c3cf50b739f2acee"
+  },
+  "video_id": "v04",
+  "sentence_id": 13,
+  "besedilo": "To so signalne molekule, ki vplivajo na delovanje imunskih celic, jetar, maščobnega tkiva, mužganov in pa črevesja.",
+  "stevilo_besed": 22,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Stamina.project"
+},
+{
+  "_id": {
+    "$oid": "6b199ce7c3cf50b739f2acfc"
+  },
+  "video_id": "v04",
+  "sentence_id": 27,
+  "besedilo": "Pri izgubju miščne mase, srkopeniji ali pa kronični neaktivnosti se ta rezerva zmanjša.",
+  "stevilo_besed": 15,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Stamina.project"
+},
+{
+  "_id": {
+    "$oid": "6b199ce7c3cf50b739f2ace9"
+  },
+  "video_id": "v04",
+  "sentence_id": 8,
+  "besedilo": "Njegovo delovanje je neposredno odvisno od presnovnega stanja telesa, razpoložljivosti energije, hormonskega okolja in unetnega ravnovesja.",
+  "stevilo_besed": 19,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Stamina.project"
+},
+{
+  "_id": {
+    "$oid": "6b199ce7c3cf50b739f2aced"
+  },
+  "video_id": "v04",
+  "sentence_id": 12,
+  "besedilo": "Med kontrakcijo izloča miokine.",
+  "stevilo_besed": 5,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Stamina.project"
+},
+{
+  "_id": {
+    "$oid": "6b199ce7c3cf50b739f2acf2"
+  },
+  "video_id": "v04",
+  "sentence_id": 17,
+  "besedilo": "Ta ima protivnetne in regulacijske učinke.",
+  "stevilo_besed": 7,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Stamina.project"
+},
+{
+  "_id": {
+    "$oid": "6b199ce7c3cf50b739f2acf7"
+  },
+  "video_id": "v04",
+  "sentence_id": 22,
+  "besedilo": "Imunski odziv je energetsko kr zahteven proces.",
+  "stevilo_besed": 8,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Stamina.project"
+},
+{
+  "_id": {
+    "$oid": "6b199ce7c3cf50b739f2ad0d"
+  },
+  "video_id": "v04",
+  "sentence_id": 44,
+  "besedilo": "Ne kot estetski projekt in ne kot fitness trend, ampak kot osnovna fiziološka strategija.",
+  "stevilo_besed": 16,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Stamina.project"
+},
+{
+  "_id": {
+    "$oid": "6b199ce7c3cf50b739f2ace5"
+  },
+  "video_id": "v04",
+  "sentence_id": 4,
+  "besedilo": "In dejansko ima ključno vlogo pr tem, kako učinkovit, odzivan in uravnotežen je naš imunski sistem.",
+  "stevilo_besed": 19,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Stamina.project"
+},
+{
+  "_id": {
+    "$oid": "6b199ce7c3cf50b739f2acfd"
+  },
+  "video_id": "v04",
+  "sentence_id": 28,
+  "besedilo": "Imunski sistem takrat deluje v bolj omajenem, v nekem stresnem okolju.",
+  "stevilo_besed": 13,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Stamina.project"
+},
+{
+  "_id": {
+    "$oid": "6b199ce7c3cf50b739f2ad12"
+  },
+  "video_id": "v04",
+  "sentence_id": 49,
+  "besedilo": "Potrebuje osnovne pogoje, da lahko deluje tako, kot je zasnovan.",
+  "stevilo_besed": 13,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Stamina.project"
+},
+{
+  "_id": {
+    "$oid": "6b199ce7c3cf50b739f2acf0"
+  },
+  "video_id": "v04",
+  "sentence_id": 15,
+  "besedilo": "V tem kontekstu je pomembno razumeti razliko.",
+  "stevilo_besed": 8,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Stamina.project"
+},
+{
+  "_id": {
+    "$oid": "6b199ce7c3cf50b739f2acfb"
+  },
+  "video_id": "v04",
+  "sentence_id": 26,
+  "besedilo": "Ko je miščna masa dovolj in je presnovno zdrava, telo laži zagotovi gradnike za očinkoviti imunski odziv, brez da bi pritem okrozil druge sisteme.",
+  "stevilo_besed": 27,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Stamina.project"
+},
+{
+  "_id": {
+    "$oid": "6b199ce7c3cf50b739f2ad05"
+  },
+  "video_id": "v04",
+  "sentence_id": 36,
+  "besedilo": "Imunski sistem ni namenjen stalni aktivaciji, njegova naloga je odziv, regulacija in umirjanje.",
+  "stevilo_besed": 16,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Stamina.project"
+},
+{
+  "_id": {
+    "$oid": "6b199ce7c3cf50b739f2ad0b"
+  },
+  "video_id": "v04",
+  "sentence_id": 42,
+  "besedilo": "Kaj je to pomeni v praksi?",
+  "stevilo_besed": 7,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Stamina.project"
+},
+{
+  "_id": {
+    "$oid": "6b199ce7c3cf50b739f2ad08"
+  },
+  "video_id": "v04",
+  "sentence_id": 39,
+  "besedilo": "To ne pomeni, da moč krepi imunski sistem v nekem popularnem smislu.",
+  "stevilo_besed": 14,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Stamina.project"
+},
+{
+  "_id": {
+    "$oid": "6b199ce7c3cf50b739f2ace6"
+  },
+  "video_id": "v04",
+  "sentence_id": 5,
+  "besedilo": "In to je fiziologija.",
+  "stevilo_besed": 5,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Stamina.project"
+},
+{
+  "_id": {
+    "$oid": "6b199ce7c3cf50b739f2acef"
+  },
+  "video_id": "v04",
+  "sentence_id": 14,
+  "besedilo": "Eden najbolj raziskanih miokinov je Interleukin 6.",
+  "stevilo_besed": 8,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Stamina.project"
+},
+{
+  "_id": {
+    "$oid": "6b199ce7c3cf50b739f2acf4"
+  },
+  "video_id": "v04",
+  "sentence_id": 19,
+  "besedilo": "In izvor signala je ključen.",
+  "stevilo_besed": 6,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Stamina.project"
+},
+{
+  "_id": {
+    "$oid": "6b199ce7c3cf50b739f2ace4"
+  },
+  "video_id": "v04",
+  "sentence_id": 3,
+  "besedilo": "Redko pa pomislimo na skeletno mišico, pa vendar je ravnoskeletna mišica eden največjih, najbolj presnovno aktivnih organov v telesu.",
+  "stevilo_besed": 22,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Stamina.project"
+},
+{
+  "_id": {
+    "$oid": "6b199ce7c3cf50b739f2acf9"
+  },
+  "video_id": "v04",
+  "sentence_id": 24,
+  "besedilo": "Imunske celice se ob aktivaciji presnovno preklopijo v stanje visoke porablje glukoze in pa aminokislin.",
+  "stevilo_besed": 16,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Stamina.project"
+},
+{
+  "_id": {
+    "$oid": "6b199ce7c3cf50b739f2ad01"
+  },
+  "video_id": "v04",
+  "sentence_id": 32,
+  "besedilo": "Kronično povišena glukoza in inzulinska rezistenca sta povezana z nizko celičnim, a dolgotranjim vnetjem, ki obremenjuje naš imunski sistem.",
+  "stevilo_besed": 22,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Stamina.project"
+},
+{
+  "_id": {
+    "$oid": "6b199ce7c3cf50b739f2ace2"
+  },
+  "video_id": "v04",
+  "sentence_id": 1,
+  "besedilo": "Imunski sistem ni samo vprašanje tvojih celic, je vprašanje tvoje skeletne mišice.",
+  "stevilo_besed": 14,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Stamina.project"
+},
+{
+  "_id": {
+    "$oid": "6b199ce7c3cf50b739f2acf3"
+  },
+  "video_id": "v04",
+  "sentence_id": 18,
+  "besedilo": "To ni isti Interleukin, ki je kronično povišen prvnetnih stanjih.",
+  "stevilo_besed": 12,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Stamina.project"
+},
+{
+  "_id": {
+    "$oid": "6b199ce7c3cf50b739f2ad00"
+  },
+  "video_id": "v04",
+  "sentence_id": 31,
+  "besedilo": "Njena občutljivost na inzulin pomembno vpliva na sistemsko vnetje.",
+  "stevilo_besed": 10,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Stamina.project"
+},
+{
+  "_id": {
+    "$oid": "6b199ce7c3cf50b739f2ad04"
+  },
+  "video_id": "v04",
+  "sentence_id": 35,
+  "besedilo": "Močna skeletna mišica torej pomeni boljši nadzor v nekaj.",
+  "stevilo_besed": 10,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Stamina.project"
+},
+{
+  "_id": {
+    "$oid": "6b199ce7c3cf50b739f2ad13"
+  },
+  "video_id": "v04",
+  "sentence_id": 50,
+  "besedilo": "Skeletna mišica je eden od teh pogojev.",
+  "stevilo_besed": 8,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Stamina.project"
+},
+{
+  "_id": {
+    "$oid": "6b199ce7c3cf50b739f2acff"
+  },
+  "video_id": "v04",
+  "sentence_id": 30,
+  "besedilo": "Tako, ko sem že rekla, je skeletna mišica glavni porabnik glukoze v telesu.",
+  "stevilo_besed": 16,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Stamina.project"
+},
+{
+  "_id": {
+    "$oid": "6b199ce7c3cf50b739f2ad0a"
+  },
+  "video_id": "v04",
+  "sentence_id": 41,
+  "besedilo": "Imunski sistem, ki se zna vklopiti in izklopiti, je znak zdravja.",
+  "stevilo_besed": 14,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Stamina.project"
+},
+{
+  "_id": {
+    "$oid": "6b199ce7c3cf50b739f2acec"
+  },
+  "video_id": "v04",
+  "sentence_id": 11,
+  "besedilo": "Donos pa vemo, da je skeletna mišica tudi endokrini organ.",
+  "stevilo_besed": 12,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Stamina.project"
+},
+{
+  "_id": {
+    "$oid": "6b199ce7c3cf50b739f2acfa"
+  },
+  "video_id": "v04",
+  "sentence_id": 25,
+  "besedilo": "Skeletna mišica je pa glavni rezervoara aminokislin v telesu.",
+  "stevilo_besed": 10,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Stamina.project"
+},
+{
+  "_id": {
+    "$oid": "6b199ce7c3cf50b739f2ace3"
+  },
+  "video_id": "v04",
+  "sentence_id": 2,
+  "besedilo": "Ko govorimo o imunskemu sistemu, si večina ljudi predstavlja bele krvničke, proti telesa in neka odpornost.",
+  "stevilo_besed": 19,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Stamina.project"
+},
+{
+  "_id": {
+    "$oid": "6b199ce7c3cf50b739f2ad09"
+  },
+  "video_id": "v04",
+  "sentence_id": 40,
+  "besedilo": "Pomeni, da omogoča boljšo regulacijo.",
+  "stevilo_besed": 7,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Stamina.project"
+},
+{
+  "_id": {
+    "$oid": "6b199ce7c3cf50b739f2ace8"
+  },
+  "video_id": "v04",
+  "sentence_id": 7,
+  "besedilo": "Imunski sistem ne deluje v vakumu.",
+  "stevilo_besed": 7,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Stamina.project"
+},
+{
+  "_id": {
+    "$oid": "6b199ce7c3cf50b739f2acea"
+  },
+  "video_id": "v04",
+  "sentence_id": 9,
+  "besedilo": "Skeletna mišica je v vseh teh procesih aktivni igravc in ne nek pasiven porabnik kalorij.",
+  "stevilo_besed": 16,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Stamina.project"
+},
+{
+  "_id": {
+    "$oid": "6b199ce7c3cf50b739f2acfe"
+  },
+  "video_id": "v04",
+  "sentence_id": 29,
+  "besedilo": "To je pa tudi eden od razlogov, zakaj so izguba miščne mase, slabša funkcionalna moč in slabši iz zidi okužb po gosto zelo povezani, zlasti pri starejših.",
+  "stevilo_besed": 31,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Stamina.project"
+},
+{
+  "_id": {
+    "$oid": "6b199ce7c3cf50b739f2ad0c"
+  },
+  "video_id": "v04",
+  "sentence_id": 43,
+  "besedilo": "To pomeni, da skrb za tvoj imunski sistem ne more biti ločena od skrbi za skeletno mišico.",
+  "stevilo_besed": 19,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Stamina.project"
+},
+{
+  "_id": {
+    "$oid": "6b199ce7c3cf50b739f2ad14"
+  },
+  "video_id": "v04",
+  "sentence_id": 51,
+  "besedilo": "Če govorimo o zdravstveni pismenosti, potem je razumevanje mišici kot imunskega zaveznika temelno znanje.",
+  "stevilo_besed": 16,
+  "tip_teksta": "izobraževalni video",
+  "vir": "Stamina.project"
+}]

@@ -1,0 +1,796 @@
+[{
+  "_id": {
+    "$oid": "6b19a2661f4df182730ba2f9"
+  },
+  "tip_analize": "pogostost_besed",
+  "video_id": "v01",
+  "rezultati": [
+    {
+      "pogostost": 11,
+      "lema": "prehrana"
+    },
+    {
+      "pogostost": 8,
+      "lema": "pomemben"
+    },
+    {
+      "pogostost": 8,
+      "lema": "športnik"
+    },
+    {
+      "pogostost": 6,
+      "lema": "beljekovina"
+    },
+    {
+      "pogostost": 6,
+      "lema": "morati"
+    },
+    {
+      "pogostost": 6,
+      "lema": "vitamin"
+    },
+    {
+      "pogostost": 5,
+      "lema": "športen"
+    },
+    {
+      "pogostost": 4,
+      "lema": "hvala"
+    },
+    {
+      "pogostost": 4,
+      "lema": "maščoba"
+    },
+    {
+      "pogostost": 4,
+      "lema": "obrok"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b19a2661f4df182730ba2fa"
+  },
+  "video_id": "v02",
+  "tip_analize": "pogostost_besed",
+  "rezultati": [
+    {
+      "pogostost": 24,
+      "lema": "masa"
+    },
+    {
+      "pogostost": 20,
+      "lema": "mišičen"
+    },
+    {
+      "pogostost": 10,
+      "lema": "trening"
+    },
+    {
+      "pogostost": 7,
+      "lema": "morati"
+    },
+    {
+      "pogostost": 6,
+      "lema": "kaloričen"
+    },
+    {
+      "pogostost": 6,
+      "lema": "maščoba"
+    },
+    {
+      "pogostost": 6,
+      "lema": "pomemben"
+    },
+    {
+      "pogostost": 5,
+      "lema": "dijeta"
+    },
+    {
+      "pogostost": 5,
+      "lema": "imeti"
+    },
+    {
+      "pogostost": 5,
+      "lema": "kako"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b19a2661f4df182730ba2fb"
+  },
+  "video_id": "v03",
+  "tip_analize": "pogostost_besed",
+  "rezultati": [
+    {
+      "pogostost": 17,
+      "lema": "mišica"
+    },
+    {
+      "pogostost": 15,
+      "lema": "sila"
+    },
+    {
+      "pogostost": 14,
+      "lema": "elastika"
+    },
+    {
+      "pogostost": 11,
+      "lema": "pomagati"
+    },
+    {
+      "pogostost": 11,
+      "lema": "tek"
+    },
+    {
+      "pogostost": 10,
+      "lema": "dejansko"
+    },
+    {
+      "pogostost": 9,
+      "lema": "močen"
+    },
+    {
+      "pogostost": 6,
+      "lema": "gibanje"
+    },
+    {
+      "pogostost": 6,
+      "lema": "pomemben"
+    },
+    {
+      "pogostost": 6,
+      "lema": "pristati"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b19a2661f4df182730ba2fc"
+  },
+  "video_id": "v04",
+  "tip_analize": "pogostost_besed",
+  "rezultati": [
+    {
+      "pogostost": 25,
+      "lema": "imunski"
+    },
+    {
+      "pogostost": 18,
+      "lema": "sistem"
+    },
+    {
+      "pogostost": 17,
+      "lema": "mišica"
+    },
+    {
+      "pogostost": 11,
+      "lema": "skeleten"
+    },
+    {
+      "pogostost": 10,
+      "lema": "telo"
+    },
+    {
+      "pogostost": 7,
+      "lema": "odziv"
+    },
+    {
+      "pogostost": 6,
+      "lema": "pomeniti"
+    },
+    {
+      "pogostost": 4,
+      "lema": "aktivacija"
+    },
+    {
+      "pogostost": 4,
+      "lema": "celica"
+    },
+    {
+      "pogostost": 4,
+      "lema": "delovati"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b19a6121f4df182730ba67e"
+  },
+  "video_id": "v01",
+  "tip_analize": "TF-IDF",
+  "kljucne_besede": [
+    {
+      "df": 1,
+      "lema": "športnik",
+      "tf": 8,
+      "idf": 1.3862943611198906,
+      "tf_idf": 11.090354888959125
+    },
+    {
+      "df": 1,
+      "lema": "beljekovina",
+      "tf": 6,
+      "idf": 1.3862943611198906,
+      "tf_idf": 8.317766166719343
+    },
+    {
+      "df": 2,
+      "lema": "prehrana",
+      "tf": 11,
+      "idf": 0.6931471805599453,
+      "tf_idf": 7.6246189861593985
+    },
+    {
+      "df": 1,
+      "lema": "športen",
+      "tf": 5,
+      "idf": 1.3862943611198906,
+      "tf_idf": 6.931471805599453
+    },
+    {
+      "df": 1,
+      "lema": "hvala",
+      "tf": 4,
+      "idf": 1.3862943611198906,
+      "tf_idf": 5.545177444479562
+    },
+    {
+      "df": 1,
+      "lema": "vsebovati",
+      "tf": 4,
+      "idf": 1.3862943611198906,
+      "tf_idf": 5.545177444479562
+    },
+    {
+      "df": 1,
+      "lema": "šport",
+      "tf": 4,
+      "idf": 1.3862943611198906,
+      "tf_idf": 5.545177444479562
+    },
+    {
+      "df": 1,
+      "lema": "železo",
+      "tf": 4,
+      "idf": 1.3862943611198906,
+      "tf_idf": 5.545177444479562
+    },
+    {
+      "df": 1,
+      "lema": "kri",
+      "tf": 3,
+      "idf": 1.3862943611198906,
+      "tf_idf": 4.1588830833596715
+    },
+    {
+      "df": 1,
+      "lema": "minuta",
+      "tf": 3,
+      "idf": 1.3862943611198906,
+      "tf_idf": 4.1588830833596715
+    }
+  ],
+  "metoda": "TF-IDF",
+  "teme": [
+    "športna prehrana",
+    "zdravje",
+    "regeneracija"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b19a6461f4df182730ba6c1"
+  },
+  "tip_analize": "TF-IDF",
+  "video_id": "v02",
+  "kljucne_besede": [
+    {
+      "df": 2,
+      "lema": "masa",
+      "tf": 24,
+      "idf": 0.6931471805599453,
+      "tf_idf": 16.635532333438686
+    },
+    {
+      "df": 2,
+      "lema": "mišičen",
+      "tf": 20,
+      "idf": 0.6931471805599453,
+      "tf_idf": 13.862943611198906
+    },
+    {
+      "df": 1,
+      "lema": "kaloričen",
+      "tf": 6,
+      "idf": 1.3862943611198906,
+      "tf_idf": 8.317766166719343
+    },
+    {
+      "df": 1,
+      "lema": "dijeta",
+      "tf": 5,
+      "idf": 1.3862943611198906,
+      "tf_idf": 6.931471805599453
+    },
+    {
+      "df": 1,
+      "lema": "posameznik",
+      "tf": 5,
+      "idf": 1.3862943611198906,
+      "tf_idf": 6.931471805599453
+    },
+    {
+      "df": 1,
+      "lema": "beljakovina",
+      "tf": 4,
+      "idf": 1.3862943611198906,
+      "tf_idf": 5.545177444479562
+    },
+    {
+      "df": 1,
+      "lema": "graditi",
+      "tf": 4,
+      "idf": 1.3862943611198906,
+      "tf_idf": 5.545177444479562
+    },
+    {
+      "df": 1,
+      "lema": "hujšanje",
+      "tf": 4,
+      "idf": 1.3862943611198906,
+      "tf_idf": 5.545177444479562
+    },
+    {
+      "df": 1,
+      "lema": "nujno",
+      "tf": 4,
+      "idf": 1.3862943611198906,
+      "tf_idf": 5.545177444479562
+    },
+    {
+      "df": 1,
+      "lema": "gainer",
+      "tf": 3,
+      "idf": 1.3862943611198906,
+      "tf_idf": 4.1588830833596715
+    }
+  ],
+  "metoda": "TF-IDF",
+  "teme": [
+    "prehrana",
+    "mišična masa",
+    "trening"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b19a6461f4df182730ba6c2"
+  },
+  "tip_analize": "TF-IDF",
+  "video_id": "v03",
+  "kljucne_besede": [
+    {
+      "df": 1,
+      "lema": "sila",
+      "tf": 15,
+      "idf": 1.3862943611198906,
+      "tf_idf": 20.79441541679836
+    },
+    {
+      "df": 1,
+      "lema": "elastika",
+      "tf": 14,
+      "idf": 1.3862943611198906,
+      "tf_idf": 19.408121055678468
+    },
+    {
+      "df": 1,
+      "lema": "tek",
+      "tf": 11,
+      "idf": 1.3862943611198906,
+      "tf_idf": 15.249237972318797
+    },
+    {
+      "df": 1,
+      "lema": "pristati",
+      "tf": 6,
+      "idf": 1.3862943611198906,
+      "tf_idf": 8.317766166719343
+    },
+    {
+      "df": 1,
+      "lema": "zgoditi",
+      "tf": 6,
+      "idf": 1.3862943611198906,
+      "tf_idf": 8.317766166719343
+    },
+    {
+      "df": 1,
+      "lema": "hitrost",
+      "tf": 5,
+      "idf": 1.3862943611198906,
+      "tf_idf": 6.931471805599453
+    },
+    {
+      "df": 1,
+      "lema": "pliometričen",
+      "tf": 5,
+      "idf": 1.3862943611198906,
+      "tf_idf": 6.931471805599453
+    },
+    {
+      "df": 1,
+      "lema": "togost",
+      "tf": 5,
+      "idf": 1.3862943611198906,
+      "tf_idf": 6.931471805599453
+    },
+    {
+      "df": 2,
+      "lema": "močen",
+      "tf": 9,
+      "idf": 0.6931471805599453,
+      "tf_idf": 6.238324625039508
+    },
+    {
+      "df": 1,
+      "lema": "absorcija",
+      "tf": 4,
+      "idf": 1.3862943611198906,
+      "tf_idf": 5.545177444479562
+    }
+  ],
+  "metoda": "TF-IDF",
+  "teme": [
+    "tek",
+    "trening moči",
+    "preprečevanje poškodb"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b19a6471f4df182730ba6c3"
+  },
+  "tip_analize": "TF-IDF",
+  "video_id": "v04",
+  "kljucne_besede": [
+    {
+      "df": 1,
+      "lema": "imunski",
+      "tf": 25,
+      "idf": 1.3862943611198906,
+      "tf_idf": 34.657359027997266
+    },
+    {
+      "df": 1,
+      "lema": "skeleten",
+      "tf": 11,
+      "idf": 1.3862943611198906,
+      "tf_idf": 15.249237972318797
+    },
+    {
+      "df": 2,
+      "lema": "sistem",
+      "tf": 18,
+      "idf": 0.6931471805599453,
+      "tf_idf": 12.476649250079015
+    },
+    {
+      "df": 1,
+      "lema": "odziv",
+      "tf": 7,
+      "idf": 1.3862943611198906,
+      "tf_idf": 9.704060527839234
+    },
+    {
+      "df": 1,
+      "lema": "aktivacija",
+      "tf": 4,
+      "idf": 1.3862943611198906,
+      "tf_idf": 5.545177444479562
+    },
+    {
+      "df": 1,
+      "lema": "celica",
+      "tf": 4,
+      "idf": 1.3862943611198906,
+      "tf_idf": 5.545177444479562
+    },
+    {
+      "df": 1,
+      "lema": "miščen",
+      "tf": 4,
+      "idf": 1.3862943611198906,
+      "tf_idf": 5.545177444479562
+    },
+    {
+      "df": 1,
+      "lema": "okolje",
+      "tf": 4,
+      "idf": 1.3862943611198906,
+      "tf_idf": 5.545177444479562
+    },
+    {
+      "df": 1,
+      "lema": "vnetje",
+      "tf": 4,
+      "idf": 1.3862943611198906,
+      "tf_idf": 5.545177444479562
+    },
+    {
+      "df": 3,
+      "lema": "mišica",
+      "tf": 17,
+      "idf": 0.28768207245178085,
+      "tf_idf": 4.890595231680274
+    }
+  ],
+  "metoda": "TF-IDF",
+  "teme": [
+    "imunski sistem",
+    "mišice",
+    "zdravje"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b19a6e71f4df182730ba79b"
+  },
+  "tip_analize": "besedne_vrste",
+  "video_id": "v01",
+  "rezultati": [
+    {
+      "stevilo": 156,
+      "del_govora": "NOUN"
+    },
+    {
+      "stevilo": 74,
+      "del_govora": "ADJ"
+    },
+    {
+      "stevilo": 64,
+      "del_govora": "VERB"
+    },
+    {
+      "stevilo": 28,
+      "del_govora": "ADV"
+    },
+    {
+      "stevilo": 15,
+      "del_govora": "DET"
+    },
+    {
+      "stevilo": 8,
+      "del_govora": "PART"
+    },
+    {
+      "stevilo": 7,
+      "del_govora": "SCONJ"
+    },
+    {
+      "stevilo": 5,
+      "del_govora": "ADP"
+    },
+    {
+      "stevilo": 3,
+      "del_govora": "CCONJ"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b19a6e71f4df182730ba79c"
+  },
+  "tip_analize": "besedne_vrste",
+  "video_id": "v02",
+  "rezultati": [
+    {
+      "stevilo": 219,
+      "del_govora": "NOUN"
+    },
+    {
+      "stevilo": 108,
+      "del_govora": "VERB"
+    },
+    {
+      "stevilo": 94,
+      "del_govora": "ADJ"
+    },
+    {
+      "stevilo": 34,
+      "del_govora": "ADV"
+    },
+    {
+      "stevilo": 17,
+      "del_govora": "DET"
+    },
+    {
+      "stevilo": 13,
+      "del_govora": "ADP"
+    },
+    {
+      "stevilo": 12,
+      "del_govora": "PART"
+    },
+    {
+      "stevilo": 11,
+      "del_govora": "SCONJ"
+    },
+    {
+      "stevilo": 8,
+      "del_govora": "PROPN"
+    },
+    {
+      "stevilo": 3,
+      "del_govora": "CCONJ"
+    },
+    {
+      "stevilo": 1,
+      "del_govora": "SYM"
+    },
+    {
+      "stevilo": 1,
+      "del_govora": "INTJ"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b19a6e71f4df182730ba79d"
+  },
+  "video_id": "v03",
+  "tip_analize": "besedne_vrste",
+  "rezultati": [
+    {
+      "stevilo": 160,
+      "del_govora": "NOUN"
+    },
+    {
+      "stevilo": 123,
+      "del_govora": "VERB"
+    },
+    {
+      "stevilo": 84,
+      "del_govora": "ADJ"
+    },
+    {
+      "stevilo": 42,
+      "del_govora": "ADV"
+    },
+    {
+      "stevilo": 18,
+      "del_govora": "ADP"
+    },
+    {
+      "stevilo": 18,
+      "del_govora": "SCONJ"
+    },
+    {
+      "stevilo": 15,
+      "del_govora": "DET"
+    },
+    {
+      "stevilo": 8,
+      "del_govora": "PART"
+    },
+    {
+      "stevilo": 3,
+      "del_govora": "CCONJ"
+    },
+    {
+      "stevilo": 1,
+      "del_govora": "INTJ"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b19a6e71f4df182730ba79e"
+  },
+  "video_id": "v04",
+  "tip_analize": "besedne_vrste",
+  "rezultati": [
+    {
+      "stevilo": 198,
+      "del_govora": "NOUN"
+    },
+    {
+      "stevilo": 142,
+      "del_govora": "ADJ"
+    },
+    {
+      "stevilo": 56,
+      "del_govora": "VERB"
+    },
+    {
+      "stevilo": 21,
+      "del_govora": "ADV"
+    },
+    {
+      "stevilo": 12,
+      "del_govora": "ADP"
+    },
+    {
+      "stevilo": 11,
+      "del_govora": "DET"
+    },
+    {
+      "stevilo": 7,
+      "del_govora": "SCONJ"
+    },
+    {
+      "stevilo": 4,
+      "del_govora": "PART"
+    },
+    {
+      "stevilo": 4,
+      "del_govora": "PROPN"
+    },
+    {
+      "stevilo": 1,
+      "del_govora": "PRON"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b19a76d1f4df182730ba826"
+  },
+  "video_id": "v01",
+  "tip_analize": "dolzina_stavkov",
+  "rezultati": [
+    {
+      "stevilo_stavkov": 43,
+      "najkrajsi_stavek": 2,
+      "najdaljsi_stavek": 82,
+      "povprecna_dolzina": 17.14
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b19a76d1f4df182730ba828"
+  },
+  "video_id": "v02",
+  "tip_analize": "dolzina_stavkov",
+  "rezultati": [
+    {
+      "stevilo_stavkov": 73,
+      "najkrajsi_stavek": 4,
+      "najdaljsi_stavek": 46,
+      "povprecna_dolzina": 14.25
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b19a76d1f4df182730ba829"
+  },
+  "video_id": "v03",
+  "tip_analize": "dolzina_stavkov",
+  "rezultati": [
+    {
+      "stevilo_stavkov": 31,
+      "najkrajsi_stavek": 4,
+      "najdaljsi_stavek": 87,
+      "povprecna_dolzina": 31.94
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b19a76d1f4df182730ba82a"
+  },
+  "tip_analize": "dolzina_stavkov",
+  "video_id": "v04",
+  "rezultati": [
+    {
+      "stevilo_stavkov": 52,
+      "najkrajsi_stavek": 5,
+      "najdaljsi_stavek": 37,
+      "povprecna_dolzina": 15.27
+    }
+  ]
+}]
